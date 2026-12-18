@@ -4,7 +4,7 @@
 # The base image is pinned by digest — a tag is a moving target, and the same
 # commit should build the same image later. This manifest carries linux/arm64,
 # which is what the server runs on.
-FROM nginx:alpine@sha256:4a73073bd557c65b759505da037898b61f1be6cbcc3c2c3aeac22d2a470c1752
+FROM nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
 
 # Replaces the stock server block. The default one serves the files but sets no
 # caching at all, so every reload pulls all six megabytes of sprites and audio
